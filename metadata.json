@@ -1,0 +1,6 @@
+{
+  "name": "BugHunter Multi-Agent QA & Debugger",
+  "description": "Aplikasi debugging berbasis 4 Agen AI berurutan untuk investigasi akar masalah, skrip reproduksi bug, perbaikan kode presisi, pengujian regresi, dan diskusi lanjutan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
